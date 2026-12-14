@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An interactive field guide to five must-visit destinations in Iloilo."
+    />
+    <title>Iloilo Field Guide</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+  
+      <section id="top" class="hero">
+        <div class="hero-copy">
+          <div>
+            <p class="eyebrow"><span></span>An interactive island itinerary</p>
+            <h1>Five ways to <em>feel Iloilo.</em></h1>
+          </div>
+          <p class="hero-intro">
+            Known as the “Heart of the Philippines,” Iloilo blends
+            centuries-old heritage, cool highland retreats, and pristine
+            island escapes. Choose a marker to begin your journey.
+          </p>
+        </div>
+
+        <div class="map-card">
+          <div class="map-layout">
+            <div class="map-canvas">
+              <img
+                class="map-art"
+                src="assets/iloilo-map.png"
+                alt="Illustrated aerial map of Iloilo Province and its surrounding islands"
+              />
+              <div class="map-shade"></div>
+              <div class="map-instruction">Select a destination</div>
+              <div id="map-pins"></div>
+            </div>
+            <aside
+              id="destination-panel"
+              class="destination-panel"
+              aria-live="polite"
+            ></aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="guide" class="guide">
+        <div class="guide-inner">
+          <div class="guide-heading">
+            <div>
+              <p class="section-label">The field notes</p>
+              <h2>Plan your route</h2>
+            </div>
+            <p>
+              From southern pilgrimage hills to the northern islands, each
+              stop reveals a different side of the province.
+            </p>
+          </div>
+          <div id="spots-list" class="spots-list"></div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-inner">
+          <p>Iloilo Field Guide · Made for curious travelers</p>
+          <p>Travel thoughtfully. Leave every place better than you found it.</p>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
